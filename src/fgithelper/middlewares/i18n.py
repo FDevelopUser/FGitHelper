@@ -10,7 +10,7 @@ from aiogram_i18n import I18nMiddleware
 from aiogram_i18n.cores.fluent_compile_core import FluentCompileCore
 from aiogram_i18n.managers import BaseManager
 
-LOCALES_DIR: Final[Path] = Path(__file__).resolve().parent.parent / "locales" / "{locale}"
+LOCALES_DIR: Final[Path] = Path(__file__).resolve().parent.parent / "locales" / "{locale}.ftl"
 SUPPORTED_LOCALES: Final[tuple[str, ...]] = ("en", "ru")
 DEFAULT_LOCALE: Final[str] = "en"
 
