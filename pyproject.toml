@@ -11,7 +11,27 @@ license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = [
     "aiogram>=3.34.0",
+    "aiogram-i18n[compiler]>=1.5",
     "httpx>=0.29.0",
+]
+classifiers = [
+    "Framework :: AsyncIO",
+    "Topic :: Communications :: Chat",
+    "Topic :: Software Development :: Version Control :: Git",
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Programming Language :: Python :: 3.16",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Natural Language :: English",
+    "Typing :: Typed"
 ]
 
 [project.scripts]
